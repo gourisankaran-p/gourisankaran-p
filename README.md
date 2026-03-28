@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Gourisankaran 👋
 
-<!--
-**gourisankaran-p/gourisankaran-p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Mechanics candidate at TU Darmstadt  
+🔬 Specializing in computational mechanics, FEA/CFD simulation, and ML-assisted modeling  
+🚀 Former research assistant at TU Darmstadt MFM group | ISRO intern  
+🌍 Erasmus+ exchange at Instituto Superior Técnico, Lisbon  
 
-Here are some ideas to get you started:
+## 🛠️ Tools & Skills
+- **Simulation:** ANSYS (CFD & FEA), Siemens NX
+- **Programming:** Python, MATLAB, SQL
+- **Computing:** HPC, Numerical Methods, Scientific Computing
+- **Currently learning:** PyANSYS, OpenFOAM, Machine Learning for Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/gourisankaran-p/)
